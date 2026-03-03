@@ -1,0 +1,482 @@
+.header.sticky{
+    background-color:white;
+
+
+}
+.header.sticky .header-nav li a{
+    color: black;
+}
+.header.sticky .header-nav li:hover a{
+    color: white;
+}
+.header_title span{
+    color: var(--color-primary);
+}
+
+.header{
+    /* border: solid; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 5%;
+    position: fixed;
+    width: 100%;
+    height: 100px;
+    z-index: 99;
+    transition: 0.3s;
+}
+.header-nav{
+    display: flex;
+
+}
+.header-nav li{
+    list-style: none;
+    padding-inline:1rem ; 
+    padding-block: 0.5rem;
+    border-radius: 99px ;
+    transition: 0.3s ease-out;
+
+}
+.header-nav li:hover {
+    background: var(--color-primary);
+    
+}
+.header-nav li:hover a{
+    color: white;
+}
+.header-nav li a{
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* destop screen */
+.header-menu{
+    display: none;
+
+}
+/* destop screen end */
+.home{
+    background: linear-gradient(to right, rgba(0,0,0,0.3), rgba(0,0,0,0)),
+    url(images/twin-lagon.jpg);
+   min-height: 100dvh;
+    background-size: cover;
+    background-position: center;
+    max-width: 100%;
+   color:white;
+   padding-top: 100px;
+
+}
+.home_small-title span{
+  color: var(--color-primary);
+}
+.home-content{
+    max-width: 500px;
+}
+.home_content-btn{
+    margin-top: 1rem;
+}
+.home-cards{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1rem;
+}
+.home-cards .home-card{
+    min-width: 200px;
+    height: 250px;
+   border-radius: 1rem;
+   background-size: cover;
+   background-position:center;
+   background-repeat: no-repeat;
+   display: flex;
+   align-items: end;
+   box-shadow: 0px 0px 20px rgba(0,0,0,0.3);
+   cursor: pointer;
+}
+.home-card-title{
+    /* border: solid  2px black; */
+    height: 50%;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.5),transparent);
+    display: flex;
+    align-items: end;
+    padding: 1rem;
+    font-weight: 600;
+
+}
+.home-card-1{
+    background-image: url("images/penida-island.jpg");
+    grid-row: span 2;
+    align-self: center;
+
+}
+.home-card-2{
+    background-image: url("images/koh-tonsay.jpg");
+}
+.home-card-3{
+    background-image: url("images/khao-sok.jpg");
+}
+
+/* about */
+.about-small-title{
+    color: var(--color-gray);
+}
+
+.about-cards{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1rem;
+    
+}
+.about-cards .about-card{
+    height: 250px;
+    width:200px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.3);
+    border-radius: 1rem;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: end;
+ 
+
+}
+.about-card-1{
+    background-image: url("images/khao-sok.jpg");
+}
+.about-card-2{
+    background-image: url("images/koh-tonsay.jpg");
+    grid-row: span 2;
+    align-self: center;
+}
+.about-card-3{
+    background-image: url("images/penida-island.jpg");
+    
+}
+.about-card-2::before{
+    content: "";
+    width: 100%;
+    height:100px;
+    background: linear-gradient(to top, rgba(0,0,0,0.5), transparent);
+    border-radius:1rem; 
+}
+.about-card2-plane{
+    width:150px ;
+    position: absolute;
+    /* right: -60px; */
+    bottom: 1;
+    left: 360px;
+
+}
+.about-stats{
+    display: flex;
+    margin-top: 1rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.about-stat-btn2{
+    background: white;
+    color:var(--color-primary);
+    border: solid 1.5px var(--color-primary);
+}
+
+.about-travel-img{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 220px;
+    z-index: -1;
+}
+
+/* Destination */
+.destinations{
+    background: linear-gradient(145deg,white 50%,#fff7f5 100%);
+}
+
+
+.destination_small-title{
+    color: var(--color-gray);
+}
+.destination_content-btn{
+    margin-top: 1rem
+}
+
+
+.swiper{
+    /* border: solid; */
+    width: 100%;
+    border-radius: 1rem;
+}
+
+.swiper_slide_container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.25s ease-out;
+
+}
+.swiper_slide_container{
+    height: 300px;
+    margin-inline: 12px;
+    margin-bottom: 2.5rem;
+    position: relative;
+    border-radius: 1rem;
+    overflow: hidden ;
+}
+.swiper_slide_container:hover img{
+   transform: scale(1.1);
+
+}
+.swiper_slide_content{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    color:white;
+    padding: 1rem;
+    background: linear-gradient(to top , rgba(0,0,0,0.7),transparent);
+     display: grid;
+    grid-template-columns: repeat(2,1fr); 
+    gap: 4px;
+
+}
+
+.swiper-content_title_swiper{
+    grid-column: span 2;
+    font-weight: 600;
+}
+.swiper_slide_content_rating{
+    justify-self: end;
+}
+
+.swiper_slide_content_rating i{
+    color:  #ffd600;
+}
+.swiper-button-next,
+.swiper-button-prev{
+    background-color: var(--color-primary);
+    border-radius: 99px;
+    transform: translateY(-12px);
+    color: white !important;
+    margin-inline: -4px !important;
+    padding: 12px;
+}
+.swiper-pagination-bullet{
+    background: var(--color-primary)!important ;
+}
+/* service section */
+.service-man-img{
+    width: 300px;
+    /* position: relative; */
+}
+.service_circle{
+    background-color: var(--color-primary);
+    height: 600px;
+    width: 600px;
+    position: absolute;
+    z-index: -1;
+    top: 120px;
+    left: -220px;
+    border-radius: 109%;
+}
+
+.service_cards{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+     
+}
+.service-card{
+    border: solid rgba(0,0,0,0.1);
+    padding :1rem;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  background-color:white;
+    cursor: pointer;
+    transition: 0.25s ease-out;
+
+}
+.service-card:hover{
+    background: var(--color-primary);
+    color: white;
+}
+.service-card:hover i{
+    background-color: rgba(255,255,255,0.2);
+}
+.service-card i{
+    background-color: var(--color-primary);
+    min-height: 50px;
+    min-width: 50px;
+    display: flex;
+    color:white;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+}
+/* .subscribe */
+.subscribe-container{
+ border: solid;
+ display:flex;
+ gap:1rem;
+ padding: 1.5rem;
+ border-radius: 25px;
+ width: 100%;
+ background: linear-gradient(to right, rgba(0,0,0,0.7),
+ transparent 50% ),url("images/khao-sok.jpg");
+ color: white;
+ object-fit: cover;
+background-position: center;
+}
+.subscribe_img{
+    min-width: 250px;
+    max-width: 250px;
+    margin-left: -80px;
+}
+.subsribe_input_container{
+    /* border: solid; */
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-top: 1rem;
+    /* justify-content: center; */
+    flex-wrap: wrap
+}
+.inpuit_email{
+    background: rgba(0,0,0,0.3);
+    border: none;
+    margin-top: 1rem;
+    outline: none;
+    padding-inline: 16px;
+    padding-block: 10px;
+    border-radius: 99px;
+    color: white;
+}
+.inpuit_email::placeholder{
+    color: rgba(255,255,255,0.7);
+}
+/* footer */
+.footer{
+    background: #151515;
+    color:white;
+    width: 100%;
+    padding-inline: 5%;
+    padding-block: 2rem;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2rem;
+}
+.home_title{
+    font-weight: 500;
+
+
+}
+.footer_menus{
+    margin-top: 1rem;
+    list-style: none;
+
+}
+.footer_menus li{
+    width: fit-content;
+
+}
+.footer_menus li a{
+    color: rgba(255,255,255,0.7);
+    cursor: pointer;
+     
+}
+.footer_menus li:hover a{
+    color: white;
+}
+.footer_divider{
+    grid-column: span 3;
+    width: 100%;
+    height: 2px;
+    background: rgba(255,255,255,0.1);
+    margin-top: 1rem;
+}
+.copyright{
+    grid-column: span 3;
+    text-align: center;
+    color: rgba(255,255,255,0.7)
+}
+@media screen and (max-width:1024px) {
+    .header-nav{
+        position: absolute;
+        flex-direction: column;
+        background: white;
+        /* color: black; */
+        width: 100%;
+        left: 0;
+        top: 100px;
+        padding-inline: 5%;
+        height: 0;
+        overflow: hidden;
+        transition: 0.3s ease-out;
+        gap: 5px;
+
+    }
+    .header.header.sticky .header-menu{
+        color:black
+    }
+    .header-nav li a{
+        color: black;
+
+    }
+    .header-menu{
+        display: block;
+        font-size: 2rem;
+        color: white;
+        cursor: pointer;
+
+
+    }
+    .header-menu .fa-xmark{
+        display: none;
+
+    }
+    .header-nav.active~.header-menu .fa-bars{
+        display: none;
+    }
+       .header-nav.active~.header-menu .fa-xmark{
+        display: block;
+    }
+    .header-nav.active{
+       height: 220px;
+       padding-block: 1rem;
+       
+    }
+    .header-nav li{
+        width:fit-content
+    }
+   /* HOme */
+   .home-cards{
+    display: flex;
+    overflow: auto;
+    width: 112%;
+    margin-inline: -6%;
+    padding-inline: 5%;
+    scrollbar-width: none;
+   }
+  /* service */
+  .service_circle{
+    top: -220px;
+  }
+  .service-card{
+    flex-wrap: wrap;
+  }
+  /* subsribe */
+  .subscribe-container{
+    flex-direction: column-reverse;
+  }
+  /* footer */
+  .footer{
+    display: flex;
+     gap: 1rem;
+    flex-direction: column;
+  }
+  .footer_menus{
+    margin-top: 1rem;
+  }
+}
